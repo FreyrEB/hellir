@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokaverkefni</title>
+    <link rel="stylesheet" href="css/styles.min.css">
+</head>
+<body>
+    <nav class="container topnav">
+
+      <section id="heim">
+         <h5><span class="icon-drawing"></span> Hellir</h5>
+      </section>
+      <input type="checkbox" id="toggle">
+      <label for="toggle"> &#9776; </label>
+      <section class="topmenu">
+        <a href="#heim" class="contrast"><span class="icon-home3"></span> Heim</a>
+        <a href="#veitingastaðurinn"><span class="icon-list2"></span> Veitingastaðurinn</a>
+        <a href="#opna"><span class="icon-clubs"></span> Opnunar tímar</a>
+        <a href="#" data-target="modal-example" onclick="toggleModal(event)" ><span class="icon-stack"></span> Innskráning</a>
+        <div class="social">
+          <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><span class="icon-play"></span></a>
+          <a href="#"><span class="icon-spotify"></span></a>
+          <a href="#"><span class="icon-github"></span></a>
+          <a href="#"><span class="icon-omega"></span></a>
+        </div>
+      </section>
+
+    </nav>
+
+    <section class="alert-message">
+      <h4>Opið alla virka daga! Pantaðu miða fyrir neðan!</h4>
+    </section>
+
+
+    <picture>
+        <source media="(min-width:80rem)" srcset="images/large.jpg">
+        <source media="(min-width:48rem)" srcset="images/medium.jpg">
+        <source media="(min-width:20rem)" srcset="images/small.jpg">
+        <img src="images/medium.jpg" alt="Skógur við vatn" style="width:auto;">
+</picture>
+    <header class="container redd msg">
+      <div class="logo animate__backInDown"><span class="icon-drawing"></span> </div>
+        <h1>Ferðumst niður í hellinn!</h1>
+        <p class="reddd">Vefsíðan lítur betur út í dark theme</p>
+    </header>
+
+    <header class="padd">
+      <h3 class="container"></h3>
+    </header>
+    <section id="slideset6">
+      <div>
+        <picture>
+          <source media="(min-width:80rem)" srcset="Vinnugogn/11.jpg">
+          <img src="Vinnugogn/111.jpg" alt="mynd 1">
+        </picture>
+      </div>
+      <div>
+        <picture>
+          <source media="(min-width:80rem)" srcset="Vinnugogn/22.jpg">
+          <img src="Vinnugogn/222.jpg" alt="mynd 2">
+        </picture>
+      </div>
+      <div>
+        <picture>
+          <source media="(min-width:80rem)" srcset="Vinnugogn/33.jpg">
+          <img src="Vinnugogn/333.jpg" alt="mynd 3">
+        </picture>
+      </div>
+      <div>
+        <picture>
+          <source media="(min-width:80rem)" srcset="Vinnugogn/44.jpg">
+          <img src="Vinnugogn/444.jpg" alt="mynd 4">
+        </picture>
+      </div>
+      <div>
+        <picture>
+          <source media="(min-width:80rem)" srcset="Vinnugogn/55.jpg">
+          <img src="Vinnugogn/555.jpg" alt="mynd 5">
+        </picture>
+      </div>
+      <div>
+        <picture>
+          <source media="(min-width:80rem)" srcset="Vinnugogn/66.jpg">
+          <img src="Vinnugogn/666.jpg" alt="mynd 6">
+        </picture>
+      </div>
+      <div>
+        <picture>
+          <source media="(min-width:80rem)" srcset="Vinnugogn/77.jpg">
+          <img src="Vinnugogn/777.jpg" alt="mynd 7">
+        </picture>
+      </div>
+    </section>
+
+    <main class="grid">
+        <article>
+            <header class="dgreen"><h3>Hellirinn</h3></header>
+            <p class="green">Í hellinum er farið langar ferðir þar sem hægt er að sjá allskyns mynjar og steina. Þú getur pantað miða fyrirfram, eða komið á staðinn sjálfan og keypt þér dags passa. Þegar þú ferð í hellinn er einn vinnumaður sem leiðir smá hóp niður til þess að sýna allt það sem gerir hellin svo einstakan.</p>
+            <footer class="dgreen">Miðar kosta 2200kr fyrir fullorðna, og 950kr fyrir börn.</footer>
+        </article>
+        <article>
+            <header class="dred" id="veitingastaðurinn"><h3>Veitingastaðurinn</h3></header>
+            <p class="reed">Við topp hellisins rétt eftir að þú labbar í gegnum aðal innganginn getur þú fundið veitingastaðinn okkar! Í honum er að finna allskyns mat, eins og t.d, pizzu, hamborgara, pasta, eftirrétti, drykki og fleira. Veitingastaðurinn er líka opinn aðeins lengur en hellirinn sjálfur, þannig að þú getur borðað seinann kvöldmat þar.</p>
+            <footer class="dred">Hægt er að kaupa áfengi, einnig eftir kl: 18:00</footer>
+        </article>
+        <article>
+            <header class="dgreen"><h3>Þemadagar</h3></header>
+            <p class="green">Nokkrum sinnum í viku eru þemadagar, þar sem eitthvað sérstakt gengur á. Til dæmis eru föstudagar pylsu dagar, og má þá kaupa ódýrar grillaðar pylsur allan daginn. Laugardagar eru líka lengri, og getur allskyns gerst á þeim dögum.</p>
+            <footer class="dgreen">Á laugardögum koma líka stundum tónlistamenn til að spila á litlu sviði í horni veitingastaðsins.</footer>
+        </article>
+        <aside class="paddd">
+            <header><h3>Ábyrgð</h3></header>
+            <p class="hvit">Til að ferðast niður í hellinn þarftu að skrifa og semja við okkur um að þú berir ábyrgð á sjálfum/sjálfri þér. Ef þú meiðir þig geturðu ekki kennt okkur um.</p>
+            <footer class="hvit">Ekki deyja. Við berum ekki ábyrgð á lífi þínu.</footer>
+        </aside>
+    </main>
+    <main class="grid" id="opna">
+    <div class="container grid">
+      
+          <table>
+  <thead>
+    <tr>
+      <th class="dred" scope="col">Dagur</th>
+      <th class="dgreen" scope="col">Opnar</th>
+      <th class="dred" scope="col">Lokar</th>
+      <th class="dgreen" scope="col">Þema</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th class="reed" scope="row">Þriðjudagur</th>
+      <td class="green">11:30</td>
+      <td class="reed">16:30</td>
+      <td class="green">-</td>
+    </tr>
+    <tr>
+      <th class="reed" scope="row">Miðvikudagur</th>
+      <td class="green">11:30</td>
+      <td class="reed">16:30</td>
+      <td class="green">Pizza dagur</td>
+    </tr>
+    <tr>
+      <th class="reed" scope="row">Fimmtudagur</th>
+      <td class="green">11:30</td>
+      <td class="reed">16:30</td>
+      <td class="green">-</td>
+    </tr>
+    <tr>
+      <th class="reed" scope="row">Föstudagur</th>
+      <td class="green">11:30</td>
+      <td class="reed">17:30</td>
+      <td class="green">Pylsu dagur</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <th class="reed" scope="row">Laugardagur</th>
+      <td class="green">10:15</td>
+      <td class="reed">22:15</td>
+      <td class="green">Kvöld skemmtum</td>
+    </tr>
+  </tfoot>
+</table>
+        <form class="margg">
+          <h3>Kaupa miða</h3>
+  <fieldset>
+    <label>
+      <p class="hvit">Nafn</p>
+      <input
+        name="first_name"
+        placeholder="Nafn"
+        autocomplete="given-name"
+      />
+    </label>
+    <label>
+      <p class="hvit">Email</p>
+      <input
+        type="email"
+        name="email"
+        placeholder="Email"
+        autocomplete="email"
+      />
+    </label>
+  </fieldset>
+
+  <input class="green" 
+    type="submit"
+    value="Borga"
+  />
+</form>
+    </div>
+    </main>
+
+        <details class="paddd" name="panel">
+            <summary class="ggreen" role="button" class="outline"><h3>FAQ - [ ]</h3></summary>
+    <p class="hvit">1. Lorem</p>
+    <p class="hvit">2. Ipsum</p>
+    <p class="hvit">3. Dolor</p>
+    <p class="hvit">4. Sit</p>
+    <p class="hvit">5. Amet</p>
+        </details>
+
+    <details class="paddd" name="panel">
+            <summary class="redd" role="button" class="outline"><h3>Fleiri upplýsingar - [ ]</h3></summary>
+    <p class="hvit">1. Við erum staðsett í Pripyat, á Austurstræti 4.</p>
+    <p class="hvit">2. Þau færð 15% afslátt af bjór þegar þú borgar ef þú notar leyniorðið: "Banani".</p>
+    <p class="hvit">3. Ef þú ferð í einhvern annan helli í stað okkar helli, þá munum við vita það.</p>
+    <p class="hvit">4. Myndavélar hafa tekið eftir skrýtnum hreyfingum neðst í hellinum um miðja nótt, nokkrum sinnum.</p>
+    <p class="hvit">5. Margir eru búnir að hverfa niðri í hellinum.</p>
+    <p class="hvit">6. Sumir hafa sagt að óvenju hávaxinn maður sé að fela sig í hellinum.</p>
+    <p class="hvit">7. Það er sagt að þessi maður sér allt, og dæmir hvern einasta hóp sem fer niður í hellinn.</p>
+    <h6 class="opacity">Hann fylgist með þér</h6>
+        </details>
+
+<footer>
+    <p class="copy hvit">&copy; 2025 FEB</p>
+</footer>
+    <div class="container topnav2">
+
+      <input class="copy" type="checkbox" id="toggle2">
+      <label class="hvit" for="toggle2"><span class="icon-bubbles2"></span> Aðstoð</label>
+
+      <section class="grid help">
+        <form action="#" method="get">
+          <legend class="hvit"><h3>Fylltu út alla reiti</h3></legend>
+          <input class="green" type="text" id="name" name="name" required placeholder="Name">
+          <input class="green" type="email" id="email" name="email" required placeholder="Email">
+          <textarea class="green" name="message" id="message" rows="4" required placeholder="Message"></textarea>
+          <input class="green hvit" type="submit" value="Senda">
+        </form>
+      </section>
+
+    </div>
+
+      <!-- Modal 
+      <section id="modal">
+        <h2>Modal</h2>
+        <button class="contrast" data-target="modal-example" onclick="toggleModal(event)">
+          Launch demo modal
+        </button>
+      </section>
+       ./ Modal -->
+        <!-- Modal example -->
+    <dialog id="modal-example">
+      <article>
+        <header>
+          <form action="admin.html" method="get">
+            <p>Nafn: <input type="text"></p>
+            <p>Password: <input type="password"></p>
+            <button tupe="submit">Senda</button>
+          </form>
+
+      </article>
+    </dialog>
+    <!-- ./ Modal example -->
+<script src="js/modal.js"></script>
+</body>
+</html>

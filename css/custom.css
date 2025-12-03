@@ -1,0 +1,288 @@
+:root, html {
+    scroll-behavior: smooth;
+}
+
+.copy {
+    text-align: center;
+}
+.logo {
+    font-size: 4rem;
+    color: #ffffff;
+}
+
+h1 {
+  color: #ffffff;
+}
+
+h3 {
+  color: #ffffff;
+}
+
+h5 {
+  color: #ffffff;
+}
+
+.alert-message {
+    background-color: #006656ff;
+    margin: 0;
+    width: 100%;
+    position: absolute;
+    top: 3rem;
+    z-index: 1000;
+    overflow: hidden;
+}
+.alert-message h4 {
+    position: relative;
+    color: rgb(245, 235, 255);
+    margin: 0;
+    padding: .3rem 0;
+    animation-name: myalert;
+    animation-duration: 20s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+@keyframes myalert {
+    from {left: 130rem;}
+    to {left:-50rem}
+}
+
+.hvit {
+  color: #ffffff;
+}
+
+#slideset6 {
+    height: 0;
+    position: relative;
+    padding-bottom: 80%;
+}
+
+#slideset6 > * {
+    animation: 30s autoplay6 infinite linear;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0.0;
+}
+
+@keyframes autoplay6 {
+    0% {opacity: 0.0;}
+    4% {opacity: 1.0;}
+    25% {opacity: 1.0;}
+    28% {opacity: 0.0;}
+    100% {opacity: 0.0;}
+}
+
+#slideset6 > *:nth-child(1) {animation-delay: 0s;}
+#slideset6 > *:nth-child(2) {animation-delay: 4s;}
+#slideset6 > *:nth-child(3) {animation-delay: 8s;}
+#slideset6 > *:nth-child(4) {animation-delay: 12s;}
+#slideset6 > *:nth-child(5) {animation-delay: 16s;}
+#slideset6 > *:nth-child(6) {animation-delay: 20s;}
+#slideset6 > *:nth-child(7) {animation-delay: 24s;}
+
+
+/*
+:root {
+  --animate-duration: 1s;
+  --animate-delay: 1s;
+  --animate-repeat: 1;
+}
+
+@-webkit-keyframes shakeY {
+  from,
+  to {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+  }
+
+  10%,
+  30%,
+  50%,
+  70%,
+  90% {
+    -webkit-transform: translate3d(0, -10px, 0);
+    transform: translate3d(0, -10px, 0);
+  }
+
+  20%,
+  40%,
+  60%,
+  80% {
+    -webkit-transform: translate3d(0, 10px, 0);
+    transform: translate3d(0, 10px, 0);
+  }
+}
+*/
+
+@keyframes shakeY {
+  from,
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+
+  10%,
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: translate3d(0, -10px, 0);
+  }
+
+  20%,
+  40%,
+  60%,
+  80% {
+    transform: translate3d(0, 10px, 0);
+  }
+}
+.animate__shakeY {
+    display: block;
+}
+.animate__shakeY :active {
+    animation-name: shakeY;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+
+
+@-webkit-keyframes backInDown {
+  0% {
+    transform: translateY(-1200px) scale(0.7);
+    opacity: 0.7;
+  }
+
+  80% {
+    transform: translateY(0px) scale(0.7);
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes backInDown {
+  0% {
+    transform: translateY(-1200px) scale(0.7);
+    opacity: 0.7;
+  }
+
+  80% {
+    transform: translateY(0px) scale(0.7);
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.animate__backInDown {
+    animation-name: backInDown;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+}
+
+
+
+body {
+  background-image: linear-gradient(rgb(165, 127, 110),rgb(110, 73, 56));
+}
+
+@media screen and (prefers-color-scheme: dark) {
+  body {
+    background-image: linear-gradient(rgb(63, 48, 39), rgb(29, 20, 14));
+  }
+}
+
+.redd {
+  background-color: rgb(102, 0, 20);
+  padding: 2rem;
+  border-color: rgb(82, 0, 16);
+}
+
+.ggreen {
+  background-color: #006656ff;
+  padding: 2rem;
+  border-color: rgb(1, 78, 67);
+}
+
+.reddd {
+  color: rgb(102, 0, 20);
+  padding: 0;
+  margin: 0;
+}
+
+.red {
+  color: #660014ff;
+}
+
+.green {
+  background-color: #006656ff;
+  padding: .5rem;
+  color: #ffffff;
+  border-color: rgb(1, 78, 67);
+}
+
+.dgreen {
+  background-color: rgb(0, 82, 71);
+  color: #ffffff;
+}
+
+.reed {
+  background-color: #ca0d3bff;
+  padding: .5rem;
+  color: #ffffff;
+}
+
+.dred {
+  background-color: rgb(141, 0, 28);
+  color: #ffffff;
+}
+
+@media screen and (min-width:48rem) {
+  .grid {
+    padding: 0%;
+    margin: 0%;
+  }
+}
+
+.padd {
+  margin-left: 4rem;
+}
+
+.paddd {
+  padding: 1.5rem;
+}
+
+@media screen and (prefers-color-scheme: light) {
+  .msg {
+    background-color: rgb(138, 0, 28);
+  }
+}
+
+@media screen and (max-width:64rem) {
+  .grid {
+    display: block;
+  }
+}
+
+.grid {
+  padding: 1rem;
+}
+
+@media screen and (min-width:60rem) {
+  .grid {
+  padding: 2rem;
+}
+}
+
+@media screen and (min-width:70rem) {
+  .margg {
+    margin-left: 4rem;
+  }
+}
+
+.opacity {
+  color: rgba(255, 255, 255, .0075);
+}

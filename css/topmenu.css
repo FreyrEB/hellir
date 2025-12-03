@@ -1,0 +1,148 @@
+:root {
+    --topnav-color: #ffffff;
+    --topnav-background: rgba(202, 13, 59, .5);
+}
+@media screen and (prefers-color-scheme: dark) {
+    :root {
+    --topnav-color: #ffffff;
+    --topnav-background: rgba(202, 13, 59, .5);
+}
+}
+
+#toggle {display: none;}
+
+.topnav {
+    display: flex;
+    flex-flow: column;
+    margin: 0;
+}
+
+.topnav h5 {
+    padding: 1rem 4rem 0 1rem;
+}
+
+.topnav label {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    padding: 0 .3rem;
+    font-size: 1.5rem;
+    border: 1px solid;
+    z-index: 1001;
+    border-radius: 4px;
+}
+
+.topmenu {
+    flex-flow: column;
+    margin: 0;
+    position: fixed;
+    top:4rem;
+    right: 1rem;
+    width: 95%;
+    background-color: var(--topnav-background);
+    z-index: 1001;
+}
+
+.topmenu a {
+    display: block;
+    width: 100%;
+    padding: 1.5rem 0 1rem 0;
+    text-decoration: none;
+    text-align: center;
+    border-bottom: 1px solid;
+    color: var(--topnav-color);
+}
+
+.social {
+    display: flex;
+    flex-flow: row;
+    margin: 0;
+    }
+
+.topmenu {
+    width: 90%;
+    display: flex;
+    margin: 0;
+    position: fixed;
+    top:4.5rem;
+    flex-flow: column;
+    z-index: 1001;
+    right: -80rem;
+    transition: all .3s ease;
+    margin-top: .5rem;
+}
+
+@media screen and (min-width:60rem){
+    .topnav label {
+        display: none;
+    }
+    .topmenu {
+        position: relative;
+        top: 0;
+        right: 0;
+        display: flex;
+        flex-flow: row;
+        transition: none;
+        background-color: transparent;
+    }
+    .topmenu a {
+        border-bottom: 0;
+        padding: 1rem 0;
+    }
+    .social a {
+        padding: 1rem .5rem;
+    }
+}
+
+#toggle:checked ~ .topmenu {
+    right: 1rem;
+    transition: all .3s ease;
+}
+
+
+
+
+
+#toggle2 {display: none;}
+
+.topnav2 {
+    display: flex;
+    flex-flow: column;
+    margin: 0;
+}
+
+.topnav2 label {
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    padding: 0 .3rem;
+    font-size: 1.5rem;
+    border: 1px solid;
+    z-index: 1001;
+    border-radius: 4px;
+}
+
+.help {
+    display: flex;
+    flex-flow: column;
+    margin: 0;
+    position: fixed;
+    width: 30rem;
+    background-color: var(--topnav-background);
+    position: fixed;
+    bottom:4.5rem;
+    z-index: 9;
+    right: -100rem;
+    transition: all .3s ease;
+}
+
+#toggle2:checked ~ .help {
+    right: 1rem;
+    transition: all .3s ease;
+}
+
+@media screen and (max-width:425px) {
+    .help {
+        width: 20rem;
+    }
+}
