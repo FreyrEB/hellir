@@ -1,0 +1,2 @@
+# hellir
+Lokaverkefni Vefhðnnun
